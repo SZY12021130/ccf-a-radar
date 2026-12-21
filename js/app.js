@@ -8,10 +8,10 @@ const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'
 
 /* ---------- datasets ---------- */
 const DATASETS = {
-  'a-conf':    { prefix:'data/',   kind:'conf',    rank:'A', label:'CCF A 会议', hero:'CCF-A 会议论文雷达', unit:'会议', span:'2023.01–2026.11' },
-  'b-conf':    { prefix:'data/b/', kind:'conf',    rank:'B', label:'CCF B 会议', hero:'CCF-B 会议论文雷达', unit:'会议', span:'2023.01–2026.11' },
-  'a-journal': { prefix:'data/j/', kind:'journal', rank:'A', label:'CCF A 期刊', hero:'CCF-A 期刊论文雷达', unit:'期刊', span:'2023.01–2026.11' },
-  'b-journal': { prefix:'data/bj/', kind:'journal', rank:'B', label:'CCF B 期刊', hero:'CCF-B 期刊论文雷达', unit:'期刊', span:'2024.01–2026.11' },
+  'a-conf':    { prefix:'data/',   kind:'conf',    rank:'A', label:'CCF A 会议', hero:'CCF-A 会议论文雷达', unit:'会议', span:'2023.01–2026.12' },
+  'b-conf':    { prefix:'data/b/', kind:'conf',    rank:'B', label:'CCF B 会议', hero:'CCF-B 会议论文雷达', unit:'会议', span:'2023.01–2026.12' },
+  'a-journal': { prefix:'data/j/', kind:'journal', rank:'A', label:'CCF A 期刊', hero:'CCF-A 期刊论文雷达', unit:'期刊', span:'2023.01–2026.12' },
+  'b-journal': { prefix:'data/bj/', kind:'journal', rank:'B', label:'CCF B 期刊', hero:'CCF-B 期刊论文雷达', unit:'期刊', span:'2024.01–2026.12' },
 };
 
 const S = {
